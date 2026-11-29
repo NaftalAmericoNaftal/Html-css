@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(111, 168, 168);
+}
+
+header{
+    text-align: center;
+    background-image: linear-gradient(to top, rgb(0, 62, 62),rgb(111, 168, 168));
+    color: white;
+    margin: 0px;
+}
+
+nav{
+    text-align: left;
+}
+
+nav > a{
+    text-decoration: none;
+    margin-right: 5px;
+    color: white;
+}
+
+nav > a:hover{
+    text-decoration: underline;
+}
+
+main{
+    background-color: white;
+    margin: 0px 50px 0px 50px;
+}
